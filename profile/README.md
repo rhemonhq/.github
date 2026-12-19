@@ -52,16 +52,16 @@ switch to a plain reader view.
 
 ### Repositories
 
-- [**rhemon**](https://github.com/rhemonhq/rhemon): the platform, with the
+- [**rhemon**](https://github.com/rhemonproject/rhemon): the platform, with the
   API, the web application and the document model.
-- [**.github**](https://github.com/rhemonhq/.github): this organization
+- [**.github**](https://github.com/rhemonproject/.github): this organization
   profile.
 
 ### Get involved
 
 Rhemon is developed in the open. Read the
-[contributing guide](https://github.com/rhemonhq/rhemon/blob/main/CONTRIBUTING.md)
+[contributing guide](https://github.com/rhemonproject/rhemon/blob/main/CONTRIBUTING.md)
 to set up the project, ask questions or share ideas in
-[Discussions](https://github.com/rhemonhq/rhemon/discussions), and report
+[Discussions](https://github.com/rhemonproject/rhemon/discussions), and report
 vulnerabilities privately as described in the
-[security policy](https://github.com/rhemonhq/rhemon/blob/main/SECURITY.md).
+[security policy](https://github.com/rhemonproject/rhemon/blob/main/SECURITY.md).
