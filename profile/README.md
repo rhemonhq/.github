@@ -3,7 +3,7 @@
   <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="Rhemon. Knowledge worth knowing." width="100%">
 </p>
 
-Rhemon is an open encyclopedia for a world of ideas, built around
+Rhemon is an independent, open-source encyclopedia built around
 accessibility, creative freedom, transparency and the preservation of
 knowledge.
 
