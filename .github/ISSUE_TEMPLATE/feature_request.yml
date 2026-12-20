@@ -6,7 +6,7 @@ body:
     attributes:
       value: >
         Ideas that still need discussion fit better in
-        [Discussions](https://github.com/rhemonhq/rhemon/discussions).
+        [Discussions](https://github.com/rhemonproject/rhemon/discussions).
         Open an issue once the problem and the direction are clear.
   - type: textarea
     id: problem

@@ -19,20 +19,25 @@ public recognition are not requirements.
 
 ### What we are building
 
-- **Rhemon** (in development): the encyclopedia, with articles, an immutable
-  revision history, accounts, a reader and a public API.
-- **Rhemon Studio** (in design): the article editor, with a simple mode for
-  text and sources and a canvas mode for free, responsive layouts.
-- **Rhemon Console** (planned): the workspace for moderation and instance
-  administration, built on server-defined roles, permissions and an audit log.
-- **Developer platform** (planned): application registration, scoped bot
-  credentials, OAuth2, webhooks and WebSocket events for bots, clients and
-  integrations.
+Rhemon is an independent, open-source encyclopedia built around the creation,
+design and sharing of knowledge.
 
-Articles are stored in an open, versioned document format that keeps content
-separate from design. Authors can shape how an article looks, while its
-structure, reading order and citations stay intact, and readers can always
-switch to a plain reader view.
+- An open encyclopedia with multilingual articles, reliable sources and a
+  transparent revision history.
+- Flexible editing tools ranging from simple text editing to freely designed,
+  responsive pages.
+- Rich visual content, including illustrations, diagrams, charts, maps and
+  interactive elements.
+- Customizable user profiles and spaces for community collaboration.
+- An open developer platform for bots, applications, extensions and
+  integrations.
+- A self-hostable platform that gives communities control over their own
+  infrastructure and data.
+
+Articles are stored in an open, versioned document format that separates
+content from design. Authors can shape how knowledge is presented while
+preserving its structure, reading order, accessibility and citations. Readers
+can always switch to a plain reader view.
 
 ### Principles
 
@@ -52,16 +57,16 @@ switch to a plain reader view.
 
 ### Repositories
 
-- [**rhemon**](https://github.com/rhemonhq/rhemon): the platform, with the
+- [**rhemon**](https://github.com/rhemonproject/rhemon): the platform, with the
   API, the web application and the document model.
-- [**.github**](https://github.com/rhemonhq/.github): this organization
+- [**.github**](https://github.com/rhemonproject/.github): this organization
   profile.
 
 ### Get involved
 
 Rhemon is developed in the open. Read the
-[contributing guide](https://github.com/rhemonhq/rhemon/blob/main/CONTRIBUTING.md)
+[contributing guide](https://github.com/rhemonproject/rhemon/blob/main/CONTRIBUTING.md)
 to set up the project, ask questions or share ideas in
-[Discussions](https://github.com/rhemonhq/rhemon/discussions), and report
+[Discussions](https://github.com/rhemonproject/rhemon/discussions), and report
 vulnerabilities privately as described in the
-[security policy](https://github.com/rhemonhq/rhemon/blob/main/SECURITY.md).
+[security policy](https://github.com/rhemonproject/rhemon/blob/main/SECURITY.md).

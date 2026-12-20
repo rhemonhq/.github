@@ -6,7 +6,7 @@ body:
     attributes:
       value: >
         Report security vulnerabilities privately as described in the
-        [security policy](https://github.com/rhemonhq/rhemon/security/policy),
+        [security policy](https://github.com/rhemonproject/rhemon/security/policy),
         not in a public issue.
   - type: textarea
     id: description
