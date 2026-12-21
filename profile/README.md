@@ -9,15 +9,15 @@ knowledge.
 
 Encyclopedias usually ask whether a subject is notable enough to be included.
 Rhemon asks whether it can be documented. A regional dish, a small software
-project or a local band can have an article, as long as it is accurate,
-supported by sources and respects privacy. Popularity, commercial success and
-public recognition are not requirements.
+project or a local band can have an article, as long as it is accurate, can be
+checked where it matters and respects privacy. Popularity, commercial success
+and public recognition are not requirements.
 
 > [!NOTE]
 > Rhemon is in pre-alpha. There are no releases and no public instance yet.
 > Reading, search, accounts and revision history work in the code. Writing in
-> the browser, moderation tools and most of the goals below are still being
-> built.
+> the browser, an interface for moderation and most of the goals below are still
+> being built.
 
 ### Where we are
 
@@ -52,9 +52,9 @@ can switch to a plain reader view.
 
 - **Free software.** Licensed under AGPL-3.0, with encyclopedia content
   intended to be published under CC BY-SA 4.0.
-- **Transparent.** Edits are meant to be published immediately and stay
-  traceable in the revision history. Privileged actions are recorded in an
-  audit log, and moderation is to follow the same rule.
+- **Transparent.** Edits are published immediately and stay traceable in the
+  revision history. Privileged actions, including moderation, are recorded in an
+  audit log.
 - **Private.** No advertising, no mandatory telemetry and no account required
   for reading.
 - **Self-hostable.** A small installation runs on a single server and does not
