@@ -1,0 +1,42 @@
+name: Accessibility problem
+description: Report something that is hard or impossible to use with assistive technology, the keyboard, zoom or a small screen.
+labels: ["accessibility", "status: needs triage"]
+body:
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What got in the way
+      description: Describe what you tried to do and where you were blocked or slowed down.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Where and how to reproduce it
+      description: Name the page or feature and the steps.
+    validations:
+      required: true
+  - type: dropdown
+    id: need
+    attributes:
+      label: Affected way of using Rhemon
+      options:
+        - Screen reader
+        - Keyboard only
+        - Zoom or large text
+        - Small screen or touch
+        - Reduced motion
+        - Colors or contrast
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, operating system and assistive technology with versions, if you know them.
+  - type: textarea
+    id: expectation
+    attributes:
+      label: What would work for you
+      description: Optional. What should happen instead?

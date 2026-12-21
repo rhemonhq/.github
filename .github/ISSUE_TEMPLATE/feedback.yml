@@ -1,0 +1,31 @@
+name: Feedback
+description: Share an experience that is neither an error nor a feature request.
+labels: ["status: needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Please do not include passwords, tokens or personal data. Report errors
+        with the bug form and vulnerabilities through the private security
+        report.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried
+      description: What did you want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: obstacles
+    attributes:
+      label: What got in the way
+      description: Anything that was unclear, slow or confusing.
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked well
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: For example laptop with Firefox, or phone with Safari.
