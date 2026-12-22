@@ -14,19 +14,20 @@ checked where it matters and respects privacy. Popularity, commercial success
 and public recognition are not requirements.
 
 > [!NOTE]
-> Rhemon is in pre-alpha. There are no releases and no public instance yet.
-> Reading, search, accounts and revision history work in the code. Writing in
-> the browser, an interface for moderation and most of the goals below are still
-> being built.
+> Rhemon is in pre-alpha. It is not open to the public yet and has no
+> releases. Reading, search, accounts, revision history, discussions and
+> moderation work in the code. Writing articles in the browser and most of the
+> goals below are still being built.
 
 ### Where we are
 
-- **Works in the code:** reading, search, accounts, revision history, images
-  with licence information, and an open, versioned article format with an
-  OpenAPI description.
-- **In development:** Rhemon Studio, the article editor, which exists but is
-  switched off by default, and Rhemon Console, the workspace for moderation and
-  administration.
+- **Works in the code:** reading, search, accounts, revision history,
+  discussions and watchlists, images with licence information, moderation and
+  administration in Rhemon Console, and an open, versioned article format with
+  an OpenAPI description.
+- **In development:** writing in the browser with Rhemon Studio, the visual
+  article editor, and a simple editor for text, images and sources. Both exist
+  but are not available yet.
 - **Goals:** everything else below.
 
 ### What we are working towards
@@ -57,13 +58,13 @@ can switch to a plain reader view.
   audit log.
 - **Private.** No advertising, no mandatory telemetry and no account required
   for reading.
-- **Self-hostable.** A small installation runs on a single server and does not
-  depend on services operated by the Rhemon project.
+- **Self-hostable.** Anyone can run Rhemon on a single server of their own,
+  without depending on services operated by the Rhemon project.
 - **Open to developers.** One documented API serves the Rhemon web
   application and is open to third-party clients. The developer platform
   around it is a goal.
 - **European infrastructure.** Running Rhemon on European infrastructure is a
-  goal of the project; no public instance exists yet.
+  goal of the project.
 
 ### Repositories
 
